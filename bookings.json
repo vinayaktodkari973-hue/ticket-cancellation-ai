@@ -1,0 +1,10 @@
+[
+    {
+        "name": "Vinayak Todkari",
+        "airline": "Indigo",
+        "route": "Pune",
+        "price": 25000.0,
+        "class": "Business",
+        "traffic": "Normal"
+    }
+]
